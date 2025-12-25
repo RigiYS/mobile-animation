@@ -32,7 +32,7 @@ const Orders = () => {
         translateY.value = withTiming(visible ? 0 : 100, {
             duration: 400,
         });
-    }, [visible]);
+    }, [translateY, visible]);
 
     const buttonStyle = useAnimatedStyle(() => ({
         transform: [{ translateY: translateY.value }],
